@@ -53,9 +53,10 @@
             <h2>Before You Submit</h2>
 
             <p>
-                Select your reward, choose a future pickup
-                date and time, and enter your loyalty
-                information to submit your request.
+                Select a menu item and choose a future pickup date
+                and time. Your points must cover the item's full
+                price. This demo uses a fixed 100-point balance;
+                points are not deducted from real accounts.
             </p>
 
         </section>
@@ -75,13 +76,13 @@
                     <legend>Claim Your Reward Here</legend>
 
                     <!-- =========================================
-                         CUSTOMER ID
+                         CUSTOMER EMAIL
                          ========================================= -->
 
                     <section class="form-group">
 
                         <label for="customerId">
-                            Customer ID (Email)
+                            Customer Email
                         </label>
 
                         <input
@@ -89,6 +90,7 @@
                             id="customerId"
                             name="customerId"
                             type="email"
+                            autocomplete="email"
                             placeholder="example@gmail.com"
                             required
                         >
@@ -100,7 +102,7 @@
                          ========================================= -->
 
                     <p>
-                        Available Reward Points:
+                        Available Reward Points (Demo Balance):
                         <strong id="availablePoints"></strong>
                     </p>
 
@@ -223,7 +225,7 @@
                     </section>
 
                     <!-- =========================================
-                         RECEIPT CHECKBOX
+                         OPTIONAL RECEIPT INFORMATION
                          ========================================= -->
 
                     <section class="checkbox-group">
@@ -236,7 +238,7 @@
                         >
 
                         <label for="receiptAttached">
-                            Receipt attached
+                            I would like a receipt (optional)
                         </label>
 
                     </section>
@@ -383,3 +385,4 @@
 
 </body>
 </html>
+
